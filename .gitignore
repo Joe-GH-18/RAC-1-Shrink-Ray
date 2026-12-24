@@ -1,0 +1,10 @@
+# Builds, traces, screenshots and anything extracted from the games: no game data in the repository.
+build/
+research/
+.venv/
+__pycache__/
+*.pyc
+# Where this machine keeps the executable, RPCS3, the installed game and the Size Matters ISO.
+*.path
+*.iso
+*.elf

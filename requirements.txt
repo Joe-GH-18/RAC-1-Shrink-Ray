@@ -1,0 +1,3 @@
+# For build.py and tools/. A released patcher needs nothing but Python 3.
+capstone
+keystone-engine
