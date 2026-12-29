@@ -5,6 +5,12 @@ RPCS3: shrink enemies and stomp them, overload them until they pop in a chain, r
 make them giants, shrink or grow NPCs, crates and the vendor, suck shrunken enemies up with the Suck
 Cannon, and shrink (or grow) Ratchet himself.
 
+**Download:** the zip on the [newest release](../../releases/latest). [Video](https://www.youtube.com/watch?v=bd9Cf9WHAlg)
+
+| ![The beam works on enemies and crates](docs/images/shrink-beam.jpg) | ![Ratchet as a giant](docs/images/shrink-giant.jpg) |
+|---|---|
+| The beam works on enemies and crates | Ratchet as a giant |
+
 ## Patching
 
 You need: the game's decrypted executable (RPCS3: Utilities > Decrypt PS3 Binaries on the game's
